@@ -1,0 +1,70 @@
+
+# ==================================================
+# Automotive AI Intelligence Agent (AAIA)
+# Git Ignore Configuration
+# ==================================================
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python compiled files and cache
+__pycache__/
+*.py[cod]
+
+# Build and distribution artifacts
+build/
+dist/
+*.egg-info/
+
+# Testing and coverage artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Code analysis cache
+.mypy_cache/
+.ruff_cache/
+
+# Application logs
+logs/*
+!logs/.gitkeep
+*.log
+
+# Local application data
+data/*
+!data/.gitkeep
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration overrides
+config/settings.local.yaml
+
+# AI model files
+*.gguf
+*.safetensors
+*.onnx
+
+# IDE and editor configuration
+.vscode/
+.idea/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+

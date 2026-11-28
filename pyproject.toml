@@ -1,0 +1,67 @@
+
+# ==================================================
+# Automotive AI Intelligence Agent (AAIA)
+# Python Project Configuration
+# ==================================================
+
+# Build system configuration
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+# Project metadata
+[project]
+name = "automotive-ai-agent"
+version = "0.1.0"
+description = "Local AI-powered automotive intelligence agent using MCP and Ollama."
+readme = "README.md"
+requires-python = ">=3.12"
+
+# Runtime dependencies
+dependencies = [
+    "ollama",
+    "mcp>=1.12,<2",
+    "jsonschema>=4.18,<5",
+    "httpx",
+    "PyYAML",
+]
+
+# Development dependencies
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "pytest-cov",
+    "ruff",
+    "mypy",
+]
+
+# Python package discovery
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["aaia*"]
+
+# Automated testing configuration
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
+addopts = "-v --strict-markers"
+asyncio_mode = "auto"
+
+# Code quality and linting configuration
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+# Static type checking configuration
+[tool.mypy]
+python_version = "3.12"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+

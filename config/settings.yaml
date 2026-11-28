@@ -1,0 +1,26 @@
+
+# Automotive AI Intelligence Agent (AAIA)
+# Central application configuration
+
+application:
+  name: "Automotive AI Intelligence Agent"
+  version: "0.1.0"
+
+# LLM  configuration
+llm:
+  provider: "ollama"
+  base_url: "http://127.0.0.1:11434"
+  model: "qwen3:1.7b"
+  timeout: 120
+  context_length: 4096
+  max_output_tokens: 1024
+  temperature: 0.1
+  thinking: false
+  keep_alive: 0
+
+# Application logging configuration
+logging:
+  level: "INFO"
+  directory: "logs"
+  filename: "aaia.log"
+
